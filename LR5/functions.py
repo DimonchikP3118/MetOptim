@@ -262,4 +262,4 @@ if __name__ == "__main__":
             ok = e < 1e-6 and t.is_feasible(p, tol=1e-6)
             bad += not ok
             print(f"{'OK ' if ok else 'ERR'} {t.name:22s} f(x*)={t(p):.10g}  f*={t.f_star:.10g}")
-    print("Ошибок:", bad
+    print("Ошибок:", bad)
