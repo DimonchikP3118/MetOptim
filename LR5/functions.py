@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
@@ -156,7 +155,7 @@ def g_mishra(x):          # (x1+5)^2 + (x2+5)^2 < 25
     return (x[0] + 5)**2 + (x[1] + 5)**2 - 25
 
 
-# ---------------------------------------------------------------- реестр
+
 _L = [
     TestFunction("rastrigin", "Растригина", rastrigin, ((-5.12, 5.12),) * 2, 0.0, ((0, 0),), shiftable=True),
     TestFunction("schwefel", "Швефеля", schwefel, ((-500, 500),) * 2, 0.0,
@@ -206,7 +205,6 @@ VARIANTS = {1: "rastrigin", 2: "schwefel", 3: "holder_table", 4: "rosenbrock", 5
             20: "branin", 21: "mishra_bird"}
 
 
-# ---------------------------------------------------- скрытые варианты для финала
 def make_variant(base: str | TestFunction, seed: int, shrink: float = 0.6) -> TestFunction:
     """
     Сдвинутая и повёрнутая версия функции: g(x) = f(x0 + R(x - c)),
