@@ -1,3 +1,13 @@
+"""
+Эталонный набор тестовых функций для практической работы
+«Битва методов оптимизации: имитация явлений природы».
+
+Один и тот же файл лежит у студентов (student_template/functions.py)
+и у преподавателя (judge/functions.py). На битве используется только
+версия преподавателя.
+
+Все функции минимизируются. Значения f* и x* проверены численно.
+"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
@@ -155,7 +165,7 @@ def g_mishra(x):          # (x1+5)^2 + (x2+5)^2 < 25
     return (x[0] + 5)**2 + (x[1] + 5)**2 - 25
 
 
-
+# ---------------------------------------------------------------- реестр
 _L = [
     TestFunction("rastrigin", "Растригина", rastrigin, ((-5.12, 5.12),) * 2, 0.0, ((0, 0),), shiftable=True),
     TestFunction("schwefel", "Швефеля", schwefel, ((-500, 500),) * 2, 0.0,
@@ -205,6 +215,7 @@ VARIANTS = {1: "rastrigin", 2: "schwefel", 3: "holder_table", 4: "rosenbrock", 5
             20: "branin", 21: "mishra_bird"}
 
 
+# ---------------------------------------------------- скрытые варианты для финала
 def make_variant(base: str | TestFunction, seed: int, shrink: float = 0.6) -> TestFunction:
     """
     Сдвинутая и повёрнутая версия функции: g(x) = f(x0 + R(x - c)),
@@ -251,4 +262,4 @@ if __name__ == "__main__":
             ok = e < 1e-6 and t.is_feasible(p, tol=1e-6)
             bad += not ok
             print(f"{'OK ' if ok else 'ERR'} {t.name:22s} f(x*)={t(p):.10g}  f*={t.f_star:.10g}")
-    print("Ошибок:", bad)
+    print("Ошибок:", bad
