@@ -1,10 +1,3 @@
-"""
-Запуск метода на тестовой функции с выводом аргументов, значения функции,
-числа вычислений и затраченного времени.
-
-    python run.py --func rastrigin --seed 1
-    python run.py --func rastrigin --runs 30          # серия запусков со статистикой
-"""
 import argparse
 import json
 import os
@@ -25,7 +18,7 @@ class BudgetExceeded(BaseException):
 
 
 class CountedF:
-    """Внешний счётчик вычислений (так же устроен счётчик на битве)."""
+    """Внешний счётчик вычислений"""
 
     def __init__(self, tf, max_nfe):
         self.tf, self.max_nfe, self.nfe = tf, max_nfe, 0
