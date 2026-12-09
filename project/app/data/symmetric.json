@@ -1,0 +1,14 @@
+{
+  "subjects": [
+    {"name": "Предмет А", "deadline_day": 2, "min_minutes": 60, "tau_hours": 2},
+    {"name": "Предмет Б", "deadline_day": 3, "min_minutes": 60, "tau_hours": 2}
+  ],
+  "daily_minutes": [120, 120, 0],
+  "step_minutes": 30,
+  "balance_penalty": 0.2,
+  "scenarios": [
+    {"name": "Равная сложность", "probability": 1, "weights": [10, 10]}
+  ],
+  "tolerance": 0.0001,
+  "max_evaluations_per_state": 2000
+}

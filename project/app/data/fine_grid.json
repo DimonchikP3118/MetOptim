@@ -1,0 +1,53 @@
+{
+  "subjects": [
+    {
+      "name": "Методы оптимизации",
+      "deadline_day": 4,
+      "min_minutes": 180,
+      "tau_hours": 4
+    },
+    {
+      "name": "Базы данных",
+      "deadline_day": 5,
+      "min_minutes": 240,
+      "tau_hours": 5
+    }
+  ],
+  "daily_minutes": [
+    180,
+    120,
+    240,
+    180,
+    180
+  ],
+  "step_minutes": 15,
+  "balance_penalty": 0.12,
+  "scenarios": [
+    {
+      "name": "Лёгкие билеты",
+      "probability": 0.6,
+      "weights": [
+        14,
+        12
+      ]
+    },
+    {
+      "name": "Обычные билеты",
+      "probability": 0.3,
+      "weights": [
+        26,
+        20
+      ]
+    },
+    {
+      "name": "Сложные билеты",
+      "probability": 0.1,
+      "weights": [
+        37,
+        60
+      ]
+    }
+  ],
+  "tolerance": 0.0001,
+  "max_evaluations_per_state": 2000
+}
